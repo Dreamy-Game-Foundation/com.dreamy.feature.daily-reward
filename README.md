@@ -1,5 +1,22 @@
 # Dreamy Daily Reward
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`DailyRewardInstaller.RegisterConfig`](Runtime/Installation/DailyRewardInstaller.cs)
+- [`DailyRewardInstaller.Install`](Runtime/Installation/DailyRewardInstaller.cs)
+- [`DailyRewardModel.GetState`](Runtime/Domain/DailyRewardModel.cs)
+- [`DailyRewardModel.Claim`](Runtime/Domain/DailyRewardModel.cs)
+
+**Asmdef:** `Dreamy.DailyReward.RewardPresentation`, `Dreamy.DailyReward.Runtime`.
+
+**Dependency:** `com.dreamy.core` ≥ 1.1.2, `com.dreamy.dataconfig` ≥ 0.2.0, `com.dreamy.datasave` ≥ 0.2.0, `com.dreamy.audio` ≥ 0.1.0, `com.dreamy.feature.economy` ≥ 0.7.0, `com.dreamy.feature` ≥ 0.2.0, `com.dreamy.ui` ≥ 0.2.0, `com.cysharp.unitask` ≥ 2.5.10, `com.dreamy.feedback` ≥ 0.4.0.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 Package quản lý lịch thưởng và tiến trình nhận đã lưu theo mô hình MVP. Game sở
 hữu UI, giao dịch economy, audio, hình ảnh và bản địa hoá.
 
